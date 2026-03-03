@@ -1,0 +1,56 @@
+{
+  "Samosa": {
+    "calories": 260,
+    "macros": {"protein": "4g", "carbs": "24g", "fats": "17g"},
+    "healthy_alternatives": [
+      {"name": "Baked Samosa", "reason": "Reduces oil content significantly by avoiding deep frying."},
+      {"name": "Roasted Chickpeas", "reason": "High protein, high fiber snack with crunchy texture."}
+    ],
+    "insight": "Samosas are calorie-dense due to deep frying. Portions should be limited."
+  },
+  "Masala Dosa": {
+    "calories": 400,
+    "macros": {"protein": "9g", "carbs": "65g", "fats": "12g"},
+    "healthy_alternatives": [
+      {"name": "Oats Dosa", "reason": "Higher fiber and lower glycemic index."},
+      {"name": "Moong Dal Chilla", "reason": "Packed with protein and easier to digest."}
+    ],
+    "insight": "A classic South Indian breakfast; use less oil on the tawa to keep it healthy."
+  },
+  "Paneer Tikka": {
+    "calories": 300,
+    "macros": {"protein": "20g", "carbs": "8g", "fats": "22g"},
+    "healthy_alternatives": [
+      {"name": "Tofu Tikka", "reason": "Lower in saturated fats and cholesterol."},
+      {"name": "Grilled Mushrooms", "reason": "Very low calorie with a similar smoky flavor."}
+    ],
+    "insight": "High in protein but also high in fats if using full-fat paneer."
+  },
+  "Butter Chicken": {
+    "calories": 450,
+    "macros": {"protein": "25g", "carbs": "10g", "fats": "35g"},
+    "healthy_alternatives": [
+      {"name": "Chicken Tikka Masala (light)", "reason": "Uses less cream and butter in the gravy."},
+      {"name": "Grilled Lemon Chicken", "reason": "Lean protein without the heavy calorie count of cream."}
+    ],
+    "insight": "The cream and butter make it very high in saturated fats; enjoy in moderation."
+  },
+  "Chole Bhature": {
+    "calories": 600,
+    "macros": {"protein": "15g", "carbs": "80g", "fats": "25g"},
+    "healthy_alternatives": [
+      {"name": "Chole with Kulcha (Wheat)", "reason": "Kulcha is often baked or lightly oiled compared to deep-fried Bhatura."},
+      {"name": "Chickpea Salad", "reason": "Maintains the protein of chole without the refined flour calories."}
+    ],
+    "insight": "Bhatura is deep-fried refined flour; swapping it for Roti or baked items helps."
+  },
+  "Dal Tadka": {
+    "calories": 250,
+    "macros": {"protein": "12g", "carbs": "35g", "fats": "8g"},
+    "healthy_alternatives": [
+      {"name": "Dal Palak", "reason": "Adds extra iron and micronutrients from spinach."},
+      {"name": "Mixed Vegetable Soup", "reason": "Even lower in calories while providing similar comfort."}
+    ],
+    "insight": "A protein staple in Indian diets; limit the 'tadka' oil for better health."
+  }
+}
